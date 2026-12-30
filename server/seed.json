@@ -1,11 +1,11 @@
 {
   "projects": [
     {
-      "id": "healthagg",
-      "name": "HealthAgg — provider search",
+      "id": "fitness-watch",
+      "name": "Fitness watch app",
       "badge": "in build",
       "cta": "Move to Validation",
-      "sub": "Product design · consolidated provider + coverage search · beta with two clinics, 2 Oct",
+      "sub": "Product design · workout tracking on the wrist · beta with two running clubs, 2 Oct",
       "kind": "pm",
       "phases": [
         "Discovery",
@@ -19,7 +19,7 @@
       "range": "18 Aug – 2 Oct",
       "deskKind": "product design",
       "deskMeta": "beta opens 2 Oct",
-      "featuredTodoId": "healthagg-1",
+      "featuredTodoId": "fitness-watch-1",
       "noteCount": 41,
       "bars": [
         {
@@ -47,7 +47,7 @@
             7
           ],
           "state": "now",
-          "note": "search + filters in dev"
+          "note": "tracking + goals in dev"
         },
         {
           "phase": "Validation",
@@ -56,7 +56,7 @@
             9
           ],
           "state": "later",
-          "note": "2 clinics, 5 days"
+          "note": "2 clubs, 5 days"
         },
         {
           "phase": "Launch",
@@ -79,25 +79,25 @@
         },
         {
           "k": "Success metric",
-          "v": "Search-to-booking ≥ 18%"
+          "v": "Start-to-finish workouts ≥ 60%"
         },
         {
           "k": "Risk",
-          "v": "Coverage data refresh is weekly, not live"
+          "v": "Phone sync is hourly, not live"
         }
       ],
       "links": [
         {
           "kind": "AHA",
-          "label": "HAG-112 Provider search"
+          "label": "FIT-112 Workout tracking"
         },
         {
           "kind": "STORY",
-          "label": "HAG-112-4 Coverage filter"
+          "label": "FIT-112-4 Goal picker"
         },
         {
           "kind": "PRD",
-          "label": "Provider search PRD v3"
+          "label": "Workout tracking PRD v3"
         }
       ],
       "linkMeta": "synced with Aha 2h ago",
@@ -108,28 +108,28 @@
           "meta": "opens 2 Oct",
           "items": [
             {
-              "k": "Search latency",
+              "k": "Start time",
               "v": "410 ms",
               "tone": "ok",
-              "note": "Well inside the 800 ms target on the clinic wifi."
+              "note": "Well inside the 800 ms target on the watch."
             },
             {
-              "k": "Coverage freshness",
-              "v": "weekly",
+              "k": "Phone sync",
+              "v": "hourly",
               "tone": "risk",
-              "note": "Refresh is batch, not live. Results can be seven days stale at the desk."
+              "note": "Sync runs in batches, not live. The phone can be an hour behind the watch."
             },
             {
-              "k": "Clinic onboarding",
+              "k": "Club onboarding",
               "v": "1 of 2",
               "tone": "warn",
-              "note": "Second clinic still needs a half-hour walkthrough with front desk."
+              "note": "Second club still needs a half-hour walkthrough with its coach."
             },
             {
               "k": "Analytics",
               "v": "instrumented",
               "tone": "ok",
-              "note": "Search-to-booking funnel events land in the dashboard."
+              "note": "Start and finish events land in the dashboard."
             }
           ]
         },
@@ -138,146 +138,146 @@
           "meta": "5 logged",
           "items": [
             {
-              "k": "Coverage filter is a chip row, not a dropdown",
+              "k": "Goal picker is a chip row, not a dropdown",
               "v": "kept",
               "tone": "ok",
-              "note": "Front desk scans faster than they select. Tested with six staff."
+              "note": "Runners tap faster than they scroll. Tested with six people."
             },
             {
-              "k": "One result card, no map view",
+              "k": "One stat per screen, no map view",
               "v": "kept",
               "tone": "ok",
-              "note": "Distance matters less than accepting the insurance."
+              "note": "Easier to read mid-run than a small map."
             },
             {
-              "k": "Saved searches",
+              "k": "Custom workouts",
               "v": "cut",
               "tone": "neutral",
-              "note": "Out of beta scope. Revisit if the same query repeats across sessions."
+              "note": "Out of beta scope. Revisit if people repeat the same workout."
             },
             {
               "k": "Stale-data banner",
               "v": "open",
               "tone": "warn",
-              "note": "Needed if the weekly refresh stays. Wording not agreed."
+              "note": "Needed if the hourly sync stays. Wording not agreed."
             }
           ]
         }
       ],
       "todos": [
         {
-          "id": "healthagg-1",
-          "text": "Cut scope for the clinic beta",
-          "hint": "filters in, saved searches out",
+          "id": "fitness-watch-1",
+          "text": "Cut scope for the watch beta",
+          "hint": "goals in, custom workouts out",
           "phase": "Build",
           "prio": "High",
           "window": "15 – 19 Sep",
           "due": "Fri",
           "subs": [
             {
-              "id": "healthagg-1a",
+              "id": "fitness-watch-1a",
               "text": "List every feature in the current build",
               "est": "1 h",
               "done": true
             },
             {
-              "id": "healthagg-1b",
+              "id": "fitness-watch-1b",
               "text": "Mark each in, out or later with the PM",
-              "hint": "saved searches out",
+              "hint": "custom workouts out",
               "est": "1 h"
             },
             {
-              "id": "healthagg-1c",
+              "id": "fitness-watch-1c",
               "text": "Update the beta scope page in the PRD",
               "est": "30 min"
             },
             {
-              "id": "healthagg-1d",
+              "id": "fitness-watch-1d",
               "text": "Walk the two engineers through the cut",
               "est": "30 min"
             }
           ]
         },
         {
-          "id": "healthagg-2",
-          "text": "Write acceptance criteria for the coverage filter",
-          "hint": "HAG-112-4",
+          "id": "fitness-watch-2",
+          "text": "Write acceptance criteria for the goal picker",
+          "hint": "FIT-112-4",
           "phase": "Build",
           "prio": "High",
           "window": "16 – 23 Sep",
           "due": "23 Sep",
           "subs": [
             {
-              "id": "healthagg-2a",
-              "text": "Happy path: filter by one insurer",
+              "id": "fitness-watch-2a",
+              "text": "Happy path: pick one goal",
               "est": "30 min"
             },
             {
-              "id": "healthagg-2b",
-              "text": "Edge cases: no insurer, stale coverage data",
+              "id": "fitness-watch-2b",
+              "text": "Edge cases: no goal, watch not synced",
               "est": "45 min"
             },
             {
-              "id": "healthagg-2c",
+              "id": "fitness-watch-2c",
               "text": "Chip row states: default, selected, disabled",
               "est": "30 min"
             }
           ]
         },
         {
-          "id": "healthagg-3",
-          "text": "Agree the weekly data refresh with the platform team",
-          "hint": "or the results go stale",
+          "id": "fitness-watch-3",
+          "text": "Agree the hourly sync with the platform team",
+          "hint": "or the stats go stale",
           "phase": "Build",
           "prio": "High",
           "window": "18 – 25 Sep",
           "due": "25 Sep",
           "subs": [
             {
-              "id": "healthagg-3a",
+              "id": "fitness-watch-3a",
               "text": "Book the meeting with platform",
               "est": "10 min"
             },
             {
-              "id": "healthagg-3b",
+              "id": "fitness-watch-3b",
               "text": "Draft the stale-data banner wording",
               "est": "30 min"
             },
             {
-              "id": "healthagg-3c",
-              "text": "Decide on the refresh day",
+              "id": "fitness-watch-3c",
+              "text": "Decide how often to sync",
               "est": "30 min"
             }
           ]
         },
         {
-          "id": "healthagg-4",
-          "text": "Recruit five testers from the two beta clinics",
-          "hint": "front-desk staff, not clinicians",
+          "id": "fitness-watch-4",
+          "text": "Recruit five testers from the two running clubs",
+          "hint": "weekend runners, not coaches",
           "phase": "Validation",
           "prio": "Medium",
           "window": "28 Sep – 3 Oct",
           "due": "3 Oct",
           "subs": [
             {
-              "id": "healthagg-4a",
-              "text": "Write the recruiting note for clinic managers",
+              "id": "fitness-watch-4a",
+              "text": "Write the recruiting note for the clubs",
               "est": "30 min"
             },
             {
-              "id": "healthagg-4b",
+              "id": "fitness-watch-4b",
               "text": "Schedule the five sessions",
               "est": "1 h"
             },
             {
-              "id": "healthagg-4c",
+              "id": "fitness-watch-4c",
               "text": "Prepare the test script",
               "est": "2 h"
             }
           ]
         },
         {
-          "id": "healthagg-5",
+          "id": "fitness-watch-5",
           "text": "Draft the staged rollout plan",
           "hint": "10% then 50%",
           "phase": "Launch",
@@ -286,7 +286,7 @@
           "due": "10 Oct"
         },
         {
-          "id": "healthagg-6",
+          "id": "fitness-watch-6",
           "text": "PRD v3 sign-off",
           "phase": "Definition",
           "prio": "High",
@@ -295,8 +295,8 @@
           "done": true
         },
         {
-          "id": "healthagg-7",
-          "text": "Twelve discovery calls with clinic staff",
+          "id": "fitness-watch-7",
+          "text": "Twelve discovery calls with runners",
           "phase": "Discovery",
           "prio": "Medium",
           "window": "31 Aug – 5 Sep",
@@ -304,8 +304,8 @@
           "done": true
         },
         {
-          "id": "healthagg-8",
-          "text": "Define the search-to-booking metric",
+          "id": "fitness-watch-8",
+          "text": "Define the workout completion metric",
           "phase": "Discovery",
           "prio": "Low",
           "window": "18 Aug",
