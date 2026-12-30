@@ -1,3 +1,11 @@
+# planAir sales demo
+
+The first planAir demo, kept as it was. Its purpose is to gauge interest in an app like this from designers before fully building it out.
+
+New work happens on `main`.
+
+---
+
 # planAir
 
 A coded prototype of **Planner** — a desktop app for one person running several
