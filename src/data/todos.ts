@@ -7,48 +7,48 @@ import type { Todo } from './types';
  * its priority.
  */
 export const TODOS: Record<string, Todo[]> = {
-  healthagg: [
+  'fitness-watch': [
     {
-      id: 'healthagg-1', text: 'Cut scope for the clinic beta', hint: 'filters in, saved searches out',
+      id: 'fitness-watch-1', text: 'Cut scope for the watch beta', hint: 'goals in, custom workouts out',
       phase: 'Build', prio: 'High', window: '15 – 19 Sep', due: 'Fri',
       subs: [
-        { id: 'healthagg-1a', text: 'List every feature in the current build', est: '1 h', done: true },
-        { id: 'healthagg-1b', text: 'Mark each in, out or later with the PM', hint: 'saved searches out', est: '1 h' },
-        { id: 'healthagg-1c', text: 'Update the beta scope page in the PRD', est: '30 min' },
-        { id: 'healthagg-1d', text: 'Walk the two engineers through the cut', est: '30 min' },
+        { id: 'fitness-watch-1a', text: 'List every feature in the current build', est: '1 h', done: true },
+        { id: 'fitness-watch-1b', text: 'Mark each in, out or later with the PM', hint: 'custom workouts out', est: '1 h' },
+        { id: 'fitness-watch-1c', text: 'Update the beta scope page in the PRD', est: '30 min' },
+        { id: 'fitness-watch-1d', text: 'Walk the two engineers through the cut', est: '30 min' },
       ],
     },
     {
-      id: 'healthagg-2', text: 'Write acceptance criteria for the coverage filter', hint: 'HAG-112-4',
+      id: 'fitness-watch-2', text: 'Write acceptance criteria for the goal picker', hint: 'FIT-112-4',
       phase: 'Build', prio: 'High', window: '16 – 23 Sep', due: '23 Sep',
       subs: [
-        { id: 'healthagg-2a', text: 'Happy path: filter by one insurer', est: '30 min' },
-        { id: 'healthagg-2b', text: 'Edge cases: no insurer, stale coverage data', est: '45 min' },
-        { id: 'healthagg-2c', text: 'Chip row states: default, selected, disabled', est: '30 min' },
+        { id: 'fitness-watch-2a', text: 'Happy path: pick one goal', est: '30 min' },
+        { id: 'fitness-watch-2b', text: 'Edge cases: no goal, watch not synced', est: '45 min' },
+        { id: 'fitness-watch-2c', text: 'Chip row states: default, selected, disabled', est: '30 min' },
       ],
     },
     {
-      id: 'healthagg-3', text: 'Agree the weekly data refresh with the platform team', hint: 'or the results go stale',
+      id: 'fitness-watch-3', text: 'Agree the hourly sync with the platform team', hint: 'or the stats go stale',
       phase: 'Build', prio: 'High', window: '18 – 25 Sep', due: '25 Sep',
       subs: [
-        { id: 'healthagg-3a', text: 'Book the meeting with platform', est: '10 min' },
-        { id: 'healthagg-3b', text: 'Draft the stale-data banner wording', est: '30 min' },
-        { id: 'healthagg-3c', text: 'Decide on the refresh day', est: '30 min' },
+        { id: 'fitness-watch-3a', text: 'Book the meeting with platform', est: '10 min' },
+        { id: 'fitness-watch-3b', text: 'Draft the stale-data banner wording', est: '30 min' },
+        { id: 'fitness-watch-3c', text: 'Decide how often to sync', est: '30 min' },
       ],
     },
     {
-      id: 'healthagg-4', text: 'Recruit five testers from the two beta clinics', hint: 'front-desk staff, not clinicians',
+      id: 'fitness-watch-4', text: 'Recruit five testers from the two running clubs', hint: 'weekend runners, not coaches',
       phase: 'Validation', prio: 'Medium', window: '28 Sep – 3 Oct', due: '3 Oct',
       subs: [
-        { id: 'healthagg-4a', text: 'Write the recruiting note for clinic managers', est: '30 min' },
-        { id: 'healthagg-4b', text: 'Schedule the five sessions', est: '1 h' },
-        { id: 'healthagg-4c', text: 'Prepare the test script', est: '2 h' },
+        { id: 'fitness-watch-4a', text: 'Write the recruiting note for the clubs', est: '30 min' },
+        { id: 'fitness-watch-4b', text: 'Schedule the five sessions', est: '1 h' },
+        { id: 'fitness-watch-4c', text: 'Prepare the test script', est: '2 h' },
       ],
     },
-    { id: 'healthagg-5', text: 'Draft the staged rollout plan', hint: '10% then 50%', phase: 'Launch', prio: 'Low', window: '6 – 10 Oct', due: '10 Oct' },
-    { id: 'healthagg-6', text: 'PRD v3 sign-off', phase: 'Definition', prio: 'High', window: '7 – 12 Sep', due: 'done', done: true },
-    { id: 'healthagg-7', text: 'Twelve discovery calls with clinic staff', phase: 'Discovery', prio: 'Medium', window: '31 Aug – 5 Sep', due: 'done', done: true },
-    { id: 'healthagg-8', text: 'Define the search-to-booking metric', phase: 'Discovery', prio: 'Low', window: '18 Aug', due: 'done', done: true },
+    { id: 'fitness-watch-5', text: 'Draft the staged rollout plan', hint: '10% then 50%', phase: 'Launch', prio: 'Low', window: '6 – 10 Oct', due: '10 Oct' },
+    { id: 'fitness-watch-6', text: 'PRD v3 sign-off', phase: 'Definition', prio: 'High', window: '7 – 12 Sep', due: 'done', done: true },
+    { id: 'fitness-watch-7', text: 'Twelve discovery calls with runners', phase: 'Discovery', prio: 'Medium', window: '31 Aug – 5 Sep', due: 'done', done: true },
+    { id: 'fitness-watch-8', text: 'Define the workout completion metric', phase: 'Discovery', prio: 'Low', window: '18 Aug', due: 'done', done: true },
   ],
 
   'ai-tutor': [

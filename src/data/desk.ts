@@ -42,9 +42,9 @@ export const DESK = {
 
 export const RESUME = {
   eyebrow: 'Pick up where you left off',
-  title: 'HealthAgg — cut the beta scope before Friday',
+  title: 'Fitness watch app — cut the beta scope before Friday',
   meta: 'Phase: Build · last touched 2 hours ago · 41 notes',
-  projectId: 'healthagg',
+  projectId: 'fitness-watch',
 };
 
 export const UP_NEXT: UpNext[] = [
@@ -73,10 +73,10 @@ export const UP_NEXT: UpNext[] = [
     urgent: false,
   },
   {
-    label: 'Cut scope for the clinic beta',
-    projectId: 'healthagg',
-    todoId: 'healthagg-1',
-    project: 'HealthAgg',
+    label: 'Cut scope for the watch beta',
+    projectId: 'fitness-watch',
+    todoId: 'fitness-watch-1',
+    project: 'Fitness watch app',
     due: 'Fri',
     urgent: true,
   },
@@ -130,7 +130,7 @@ export const NOTES: Note[] = [
 export const QUESTIONS: Question[] = [
   { text: 'Is 8 mm pile too short for the hallway traffic?', project: 'Moss Cube · A' },
   { text: 'Can the spiral hold its shape in cut pile at all?', project: 'Moss Cube · B' },
-  { text: 'Does the weekly coverage refresh undermine the metric?', project: 'HealthAgg' },
+  { text: 'Does the hourly sync undermine the metric?', project: 'Fitness watch app' },
   {
     text: 'What does personalization actually mean here — pace, reading level, or interests?',
     project: 'AI tutor',
@@ -142,7 +142,7 @@ export const QUESTIONS: Question[] = [
 export const WEEK: WeekRow[] = [
   { day: 'Mon', label: 'Pick the three greens', tone: 'accent' },
   { day: 'Tue', label: 'Teacher call — eval set', tone: 'neutral' },
-  { day: 'Wed', label: 'HealthAgg scope cut', tone: 'neutral' },
+  { day: 'Wed', label: 'Watch app scope cut', tone: 'neutral' },
   { day: 'Thu', label: 'Yarn order closes', tone: 'deadline' },
 ];
 
